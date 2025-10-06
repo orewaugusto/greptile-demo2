@@ -4,3 +4,11 @@ function sum(arr) {
 }
 
 module.exports = { sum };
+
+// intentionally bad: evaluates user input (security issue)
+function calc(expr) {
+  // naive: using eval on untrusted input
+  return eval(expr);
+}
+
+module.exports = { calc };
